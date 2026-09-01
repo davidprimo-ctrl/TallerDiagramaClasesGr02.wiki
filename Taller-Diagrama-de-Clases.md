@@ -1,6 +1,5 @@
-# Taller Diagrama de Clases
 ## Contexto
-Aquí va el contexto
+Este taller consiste en diseñar los diagramas de clases para los casos de una tienda online y un robot de 4 pasos.
 
 ## Integrantes
 | Código     | Nombre             |
