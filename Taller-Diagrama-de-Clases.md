@@ -5,8 +5,8 @@ Este taller consiste en diseñar los diagramas de clases para los casos de una t
 | Código     | Nombre             |
 | ---------- | ------------------ |
 | 2220241003 | Santiago Primo     |
-| 2220241003 | Juan Berbesí       |
-| 2220241003 | Sergio Gutiérrez   |
+| 2220241090 | Juan Berbesí       |
+| 2220241016 | Sergio Gutiérrez   |
 
   
 
